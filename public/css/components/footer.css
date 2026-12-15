@@ -1,0 +1,24 @@
+.myfooter {
+    background-color: #151515;
+    color: #aaa;
+    padding: 25px 20px;
+    text-align: center;
+    border-top: 2px solid #dc3545;
+    margin-top: 50px;
+}
+
+.myfooter p {
+    margin: 0;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+.myfooter a {
+    color: #dc3545;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.myfooter a:hover {
+    color: #fff;
+}

@@ -1,0 +1,170 @@
+/* NAVBAR */
+
+.custom-navbar {
+    background: #ffffff;
+    border-bottom: 1px solid #f0e8e3;
+    padding: 18px 0;
+    width: 100%;
+}
+
+/* BRAND */
+
+.brand {
+    font-size: 25px;
+    font-weight: 800;
+    color: #222;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.brand span {
+    color: #e63946;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #666;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #e63946;
+}
+
+/* ACTIONS */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* SEARCH */
+
+.search-form {
+    display: flex;
+    align-items: center;
+    background: #f8f5f2;
+    border: 1px solid #eee5df;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+.search-form:focus-within {
+    border-color: #e63946;
+}
+
+.search-form input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #222;
+    padding: 10px 13px;
+    width: 190px;
+}
+
+.search-form input::placeholder {
+    color: #999;
+}
+
+.search-form button {
+    background: #e63946;
+    border: none;
+    color: white;
+    padding: 0 15px;
+    height: 42px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.search-form button:hover {
+    background: #c92f3b;
+}
+
+/* AUTH BUTTONS */
+
+.login-btn,
+.register-btn {
+    text-decoration: none;
+    padding: 10px 17px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.login-btn {
+    color: #333;
+    border: 1px solid #e8e0da;
+}
+
+.login-btn:hover {
+    background: #fff4ed;
+    color: #e63946;
+}
+
+.register-btn {
+    background: #e63946;
+    color: white;
+    border: 1px solid #e63946;
+}
+
+.register-btn:hover {
+    background: #c92f3b;
+    border-color: #c92f3b;
+    color: white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    .nav-actions {
+        gap: 8px;
+    }
+
+    .search-form input {
+        width: 130px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 767px) {
+    .custom-navbar .container {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .nav-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .search-form {
+        flex: 1;
+    }
+
+    .search-form input {
+        width: 100%;
+    }
+}

@@ -1,0 +1,47 @@
+.mycard {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 100%;
+    border: 1px solid #eee;
+    transition: box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.mycard:hover {
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Restaurant image */
+.mycard img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Information below image */
+.mycard .card-body {
+    padding: 12px 14px;
+}
+
+.mycard .card-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.mycard .card-text {
+    color: #777;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.mycard .price {
+    color: #222;
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin: 0;
+}
